@@ -78,3 +78,57 @@ body {
   color: #c2410c;
   margin-top: -1.25em;
 }
+
+.favs {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+}
+
+#wrapper .fav {
+  min-height: 180px;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #fb923c;
+  color: black;
+  text-decoration: none;
+}
+
+#wrapper .fav:visited {
+  color: black;
+}
+
+#wrapper .fav:nth-child(4n + 1),
+#wrapper .fav:nth-child(4n) {
+  grid-column: span 2;
+}
+
+.orange1 {
+  background-color: #fff3e6;
+}
+.orange2 {
+  background-color: #fed7aa;
+}
+.orange3 {
+  background-color: #fdba74;
+}
+.orange4 {
+  background-color: #fb923c;
+}
+
+.fav b {
+  text-decoration: underline;
+  color: #312e81;
+}
+
+.fav:visited b {
+  color: #c2410c;
+}
+
+.fav:hover b {
+  color: #312e81;
+}
+
+#wrapper .fav:hover {
+  border-color: #312e81;
+}
