@@ -49,12 +49,39 @@ body {
   color: #c2410c;
 }
 
-.post-card {
+#wrapper .post-card {
+  display: block;
   background-color: #fff3e6;
   border: 1px solid #fb923c;
   border-radius: 8px;
   padding: 16px 20px;
   margin-bottom: 16px;
+  color: black;
+  text-decoration: none;
+}
+
+#wrapper .post-card:visited {
+  color: black;
+}
+
+.post-title {
+  font-size: 1.3em;
+  margin: 4px 0 8px;
+  color: #312e81;
+  text-decoration: underline;
+}
+
+.post-card:visited .post-title {
+  color: #c2410c;
+}
+
+.post-card:hover .post-title {
+  color: #312e81;
+}
+
+#wrapper .post-card:hover {
+  border-color: #312e81;
+  background-color: #dbeafe;
 }
 
 .post-date {
@@ -63,16 +90,11 @@ body {
   margin: 0;
 }
 
-.post-title {
-  font-size: 1.3em;
-  margin: 4px 0 8px;
-}
-
 .post-preview {
   margin: 0;
 }
 
-.post-description {
+.postadescription {
   font-size: 1.2em;
   font-style: italic;
   color: #c2410c;
@@ -127,6 +149,7 @@ body {
 
 .fav:hover b {
   color: #312e81;
+  text-decoration: italic;
 }
 
 #wrapper .fav:hover {

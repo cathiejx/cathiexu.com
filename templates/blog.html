@@ -3,10 +3,10 @@
     <h1 class="title">{{ section.title }}</h1>
     {{ section.content | safe }}
     {% for page in section.pages %}
-        <div class="post-card">
+        <a class="post-card" href="{{ page.permalink | safe }}">
             <p class="post-date">{{ page.date }}</p>
-            <h2 class="post-title"><a href="{{ page.permalink | safe }}">{{ page.title }}</a></h2>
+            <h2 class="post-title">{{ page.title }}</h2>
             {% if page.description %}<p class="post-preview">{{ page.description }}</p>{% endif %}
-        </div>
+        </a>
     {% endfor %}
 {% endblock content %}
