@@ -4,7 +4,8 @@ title = "about"
 
 # hi! (again)
 
-My name is Catherine Xu. I'm currently an undergraduate at MIT studying 18 (Mathematics) and 6-5 (Electrical Engineering and Computer Science).
+My name is Catherine, I'm currently an undergraduate at MIT studying 18 (Mathematics) and 6-5
+(Electrical Engineering and Computer Science). I'm also interested in AI safety and *doing things well*.
 
 <br>
 
@@ -15,10 +16,12 @@ My name is Catherine Xu. I'm currently an undergraduate at MIT studying 18 (Math
 **Currently**, I am working on:
 
 - This website
+- Writing about AI safety at [https://cressmelon.substack.com/](https://cressmelon.substack.com/).
 
-and soon, I want to be working on:
+and soon, I will be/want to be working on:
 
-- [Disclosing what I have planned next. I am mysterious and nonchalant for now hehe.]
+- [Visiting SF 12/21-01/03](https://bluedot.org/grants/rapid) to talk to people about AIS —
+if this sounds like something you'd be interested in, please reach out!
 
 **Previously**, I did a lot of math:
 
