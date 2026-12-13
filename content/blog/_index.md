@@ -5,4 +5,4 @@ template = "blog.html"
 page_template = "blog-page.html"
 +++
 
-*A selection of posts from my private blog + more!*
+*A selection of posts from my private blog, my public Substack, and more!*
