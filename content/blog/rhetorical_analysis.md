@@ -123,6 +123,8 @@ think that this essay is again about his bitterness in his inability to be as *s
 that even if he had the long ponytail, it would not have **“swung as proudly as these girls’ do.”** He is not envious of these girls or regretful of his own
 life, because he knows he would not have been comfortable in their shoes. Instead, he feels secure in his own, admiring others as they live their own lives.
 
+---
+
 [^1]: The way this works at my school is that he takes a bunch of essays out for each period (usually 1st and 3rd get 2nd period’s, and 2nd gets 1st and 3rd’s)
     and puts them side by side on the board. He then asks: “do you like teal or orange better?” (the texts were teal and orange) and we’d analyze why we chose
     what we did.
