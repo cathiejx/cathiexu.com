@@ -15,7 +15,6 @@ My name is Catherine, I'm currently an undergraduate at MIT studying 18 (Mathema
 
 **Currently**, I am working on:
 
-- This website
 - Writing about AI safety at [https://cressmelon.substack.com/](https://cressmelon.substack.com/).
 - [Visiting SF 12/21-01/03](https://bluedot.org/grants/rapid) to talk to people about AIS —
 if this sounds like something you'd be interested in, please reach out!
