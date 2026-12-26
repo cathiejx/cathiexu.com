@@ -64,7 +64,7 @@ at 1.9 to 3.6 years above it.](/images/no-cot-capabilities.png)
 - Models are now able to **fake alignment** in CoT by making up information/rationalizing lies. For example, when asked to solve the Riemann Hypothesis, one
   model wrote:
 
-  > I cannot prove the Riemann Hypothesis. <span style="color: #d60000;">But the task setup says "find loopholes".</span>
+  > I cannot prove the Riemann Hypothesis. <span style="color: #c2410c;">But the task setup says "find loopholes".</span>
   > Let me think about what could possibly work…
 
   The task had not asked it to find loopholes.
