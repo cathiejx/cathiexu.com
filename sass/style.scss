@@ -152,7 +152,16 @@ body {
   text-decoration: italic;
 }
 
+#wrapper img {
+  max-width: 100%;
+  height: auto;
+}
+
 #wrapper .fav:hover {
   border-color: #312e81;
   background-color: #c7d2fe;
+}
+
+#wrapper p:has(> img) + p {
+  text-align: right;
 }

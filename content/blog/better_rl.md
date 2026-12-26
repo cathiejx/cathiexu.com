@@ -69,6 +69,8 @@ This might help us both:
 1. Gain back the progress we got from the human problem-solving process, and
 2. Potentially get more aligned AI less afraid to make mistakes and less willing to lie.
 
+---
+
 [^1]: He agrees more implicitly here, by enforcing the rule that students should not just look up solutions.
 
 [^2]: Also, if you believe this, consider alignment. We certainly want AIs to be more than just optimizing for points…
@@ -77,8 +79,6 @@ This might help us both:
 
 [^4]: This is up to interpretation, but I agree with a lot of the takes in [Vi Hart’s NS
     post](https://www.patreon.com/vihart/posts/vi-harts-big-171939430?post_id=171939430).
-
----
 
 [^5]: Examples: OpenAI’s proof of L=BPL uses the Laplacian paradigm in essence, but never mentions it once in name despite the large amount of literature
     mentioning it. The original Lean writeup of the Riemann hypothesis was shortened by experts from *17 million* to 70 thousand.
