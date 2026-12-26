@@ -5,7 +5,7 @@ title = "about"
 # hi! (again)
 
 My name is Catherine, I'm currently an undergraduate at MIT studying 18 (Mathematics) and 6-5
-(Electrical Engineering and Computer Science). I'm also interested in AI safety and *doing things well*.
+(Electrical Engineering and Computer Science). I'm also interested in AI safety and I believe in doing things simply and doing things well.
 
 <br>
 
