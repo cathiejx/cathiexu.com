@@ -3,6 +3,9 @@ title = "a better way to rl ai"
 date = 2026-12-08
 draft = false
 description = "solving problems correctly is not the correct way to solve problems"
+
+[extra]
+substack = "https://cressmelon.substack.com/p/a-better-way-to-rl-ai"
 +++
 
 [Every](https://blog.evanchen.cc/hard-and-soft/)

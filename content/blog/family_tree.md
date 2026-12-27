@@ -3,6 +3,9 @@ title = "family tree"
 date = 2026-02-05
 draft = false
 description = "inspired by the drive to my last aime"
+
+[extra]
+substack = "https://cathiexu.substack.com/p/family-tree"
 +++
 
 When Lila[^1] was born, her parents planted a tree in her backyard. It was meant to represent everything she was and everything she came from, they said, as

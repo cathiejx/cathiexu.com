@@ -3,6 +3,9 @@ title = "i have an itch..."
 date = 2025-09-25
 draft = false
 description = "rhetorical analysis"
+
+[extra]
+substack = "https://cathiexu.substack.com/p/i-have-an-itch"
 +++
 
 **Note:** this was written in one take three days ago. I have not touched it or edited it since.

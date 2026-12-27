@@ -3,6 +3,9 @@ title = "why we should pause ai capabilities"
 date = 2026-12-07
 draft = false
 description = "a brief argument, from a philosophical perspective"
+
+[extra]
+substack = "https://cressmelon.substack.com/p/why-we-should-pause-ai-capabilities"
 +++
 
 Before, I was skeptical of a “complete pause” on capabilities — what about the race with China, what about all of the benefits that AI could bring (cures to

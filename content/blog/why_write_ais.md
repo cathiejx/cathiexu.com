@@ -3,6 +3,9 @@ title = "why you should think about writing (or not writing) about ai safety"
 date = 2026-12-10
 draft = false
 description = "& how it will help you articulate your opinions"
+
+[extra]
+substack = "https://cressmelon.substack.com/p/why-you-should-think-about-writing"
 +++
 
 I would like to begin with the disclaimer that *AI safety is not for everyone*. I hate when people try to convince others things like “AIS is the most important

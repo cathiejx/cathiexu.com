@@ -177,3 +177,25 @@ body {
 #wrapper blockquote p {
   margin: 0;
 }
+
+/* The date line: date, then a gap, then the Substack link */
+.subtitle {
+  display: flex;
+  align-items: center; /* lines them up vertically */
+  gap: 1.5em; /* space between the date and the link */
+}
+
+/* The Substack link next to a post's date */
+#wrapper .subtitle a,
+#wrapper .subtitle a:visited {
+  font-family: "Courier New", monospace; /* same font as your .mono text */
+  color: #c2410c; /* burnt orange, before and after visiting */
+  text-decoration: none; /* no underline */
+  background: linear-gradient(
+    transparent 30%,
+    #fff3e6 30%,
+    #fff3e6 80%,
+    transparent 80%
+  ); /* soft peach highlighter stripe across the middle */
+  padding: 0 2px; /* lets the stripe extend a little past the text */
+}

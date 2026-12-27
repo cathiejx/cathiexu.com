@@ -3,6 +3,9 @@ title = "a crash course in nn + thoughts"
 date = 2026-12-26
 draft = false
 description = "good to read before reading attention is all you need + andrej karpathy"
+
+[extra]
+substack = "https://cressmelon.substack.com/p/a-crash-course-in-nn-thoughts"
 +++
 
 I think I was taught the rough structure of how NNs work back in maybe 2022[^1]? This was doable because the actual math/structure behind NNs is surprisingly

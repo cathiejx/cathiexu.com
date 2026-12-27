@@ -3,6 +3,9 @@ title = "capabilities are moving much much faster than we can align them"
 date = 2026-12-25
 draft = false
 description = "metr’s 12/22 assessment(s), anthropic’s updated alignment evaluations"
+
+[extra]
+substack = "https://cressmelon.substack.com/p/capabilities-are-moving-much-much"
 +++
 
 [^1]

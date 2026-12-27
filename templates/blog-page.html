@@ -2,6 +2,6 @@
 {% block content %}
     <h1 class="title">{{ page.title }}</h1>
     {% if page.description %}<p class="post-description">{{ page.description }}</p>{% endif %}
-    <p class="subtitle"><strong>{{ page.date }}</strong></p>
+    <p class="subtitle"><strong>{{ page.date | date(format="%m-%d-%Y") }}</strong>{% if page.extra.substack %} <a href="{{ page.extra.substack }}">[{{ page.extra.substack | replace(from="https://", to="") | split(pat="/") | first }}]</a>{% endif %}</p>
     {{ page.content | safe }}
 {% endblock content %}
