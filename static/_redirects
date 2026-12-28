@@ -1,0 +1,8 @@
+# Sends every page to the new site. To bring this site back, delete this file.
+# These have no page of their own over there, so they go to the homepage.
+/contact https://space.cathiexu.com/ 301
+/contact/* https://space.cathiexu.com/ 301
+/67 https://space.cathiexu.com/ 301
+/67/* https://space.cathiexu.com/ 301
+# Everything else keeps its address.
+/* https://space.cathiexu.com/:splat 301
